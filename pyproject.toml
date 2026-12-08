@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biomati"
+version = "1.0.0"
+description = "Query-wise multi-positive target retrieval over a fixed protein catalog"
+requires-python = ">=3.10,<3.12"
+license = {file = "LICENSE"}
+readme = "README.md"
+dependencies = [
+  "numpy>=1.26,<2",
+  "pandas>=2.2,<2.4",
+  "scipy>=1.13,<1.14",
+  "scikit-learn>=1.5,<1.7",
+  "torch>=2.1,<2.2",
+  "safetensors>=0.5,<1",
+  "rdkit==2026.3.2",
+  "transformers==4.50.3",
+]
+
+[project.urls]
+Repository = "https://github.com/XMUBioinfo/BioMATI"
+
+[tool.setuptools.packages.find]
+include = ["biomati*"]
